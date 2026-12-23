@@ -1,8 +1,8 @@
 cask "pocket-vibe-server" do
-  version "1.0.0,217"
-  sha256 "ab9e08aca825d39f081fd2ac481bf0ff2cd646a0a81fad56a7b24dcd1a689793"
+  version "1.0.0,218"
+  sha256 "b4d80431ed5e4a41fbb82334ad7bd3491c805e61294a18d76630ba9fbad7a7b2"
 
-  url "https://remote.changhai.me/downloads/Pocket-Vibe-#{version.csv.first}-313-mac#{version.csv.second}-arm64.dmg"
+  url "https://remote.changhai.me/downloads/Pocket-Vibe-#{version.csv.first}-315-mac#{version.csv.second}-arm64.dmg"
   name "Pocket Vibe Server"
   desc "Host Codex and Claude Code chats for paired Pocket Vibe devices"
   homepage "https://remote.changhai.me/mac/"
